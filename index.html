@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f9eaf0">
+  <title>Pinklish | British English Learning</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- =================================
+     LOGIN SCREEN
+================================= -->
+
+<div class="login-screen" id="loginScreen">
+
+  <div class="login-card">
+
+    <div class="login-decoration">✦</div>
+    <div class="login-bow">🎀</div>
+
+    <p class="login-small-title">WELCOME TO</p>
+    <h1 class="login-logo">Pinklish<span>.</span></h1>
+
+    <p class="login-subtitle">
+      Your Beautiful English Journey Begins Here
+    </p>
+
+    <div class="login-divider">♡</div>
+
+    <form id="loginForm">
+
+      <div class="login-input-group">
+        <label for="loginName">Your Name</label>
+        <input type="text" id="loginName"
+          placeholder="Enter your name" required>
+      </div>
+
+      <div class="login-input-group">
+        <label for="loginEmail">Email Address</label>
+        <input type="email" id="loginEmail"
+          placeholder="Enter your email" required>
+      </div>
+
+      <div class="login-input-group">
+        <label for="loginPassword">Password</label>
+        <input type="password" id="loginPassword"
+          placeholder="Enter your password" required>
+      </div>
+
+      <button type="submit" class="login-button">
+        Enter Pinklish ♡
+      </button>
+
+    </form>
+
+    <button type="button" id="musicButton"
+      class="login-music-button">
+      ♫ Play Login Music
+    </button>
+
+    <p class="login-footer">
+      Made with love, elegance & a little sparkle ✨
+    </p>
+
+  </div>
+</div>
+
+
+<!-- =================================
+     MAIN WEBSITE
+================================= -->
+
+<div id="mainWebsite" class="main-website">
+
+  <!-- NAVIGATION -->
+
+  <header class="navbar">
+
+    <a href="#home" class="logo">Pinklish<span>.</span></a>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#vocabulary">Vocabulary</a>
+      <a href="#grammar">Grammar</a>
+      <a href="#conversation">Conversation</a>
+      <a href="#pronunciation">Pronunciation</a>
+      <a href="#quiz">Quiz</a>
+      <a href="#progress">Progress</a>
+      <a href="#about">About Me</a>
+    </nav>
+
+  </header>
+
+
+  <!-- HOME -->
+
+  <section class="hero" id="home">
+
+    <div class="hero-content">
+
+      <p class="eyebrow">WELCOME TO YOUR ENGLISH JOURNEY</p>
+
+      <h1>
+        Speak English<br>
+        with <span>Elegance.</span>
+      </h1>
+
+      <p class="hero-description">
+        Learn English beautifully with Pinklish.
+        Discover vocabulary, grammar, conversations,
+        and British pronunciation in one lovely place.
+      </p>
+
+      <a href="#vocabulary" class="primary-btn">
+        Start Learning →
+      </a>
+
+      <p class="hero-note">
+        ✦ Beginner Friendly · British English · Learn at Your Own Pace
+      </p>
+
+      <p class="welcome-user">
+        Welcome, <span id="welcomeName">Learner</span> ♡
+      </p>
+
+    </div>
+
+    <div class="hero-decoration">
+      <div class="hero-circle">
+        <span class="crown">♕</span>
+        <h2>Learn<br>Beautifully</h2>
+        <p>One word at a time</p>
+        <span class="flower">✿ ✧ ✿</span>
+      </div>
+    </div>
+
+  </section>
+
+
+  <!-- VOCABULARY -->
+
+  <section class="section" id="vocabulary">
+
+    <div class="section-heading">
+      <p class="eyebrow">EXPAND YOUR WORDS</p>
+      <h2>Daily <span>Vocabulary</span></h2>
+      <p>Learn useful English words with British pronunciation.</p>
+    </div>
+
+    <div class="vocabulary-grid">
+
+      <article class="word-card">
+        <p class="word-category">ADJECTIVE</p>
+        <h3>Beautiful</h3>
+        <p class="meaning">Cantik / Indah</p>
+        <p class="example">"You look beautiful today."</p>
+        <button class="audio-btn" data-speak="Beautiful">♫ Listen</button>
+      </article>
+
+      <article class="word-card">
+        <p class="word-category">NOUN</p>
+        <h3>Dream</h3>
+        <p class="meaning">Mimpi / Impian</p>
+        <p class="example">"Never give up on your dreams."</p>
+        <button class="audio-btn" data-speak="Dream">♫ Listen</button>
+      </article>
+
+      <article class="word-card">
+        <p class="word-category">VERB</p>
+        <h3>Learn</h3>
+        <p class="meaning">Belajar</p>
+        <p class="example">"I love to learn new things."</p>
+        <button class="audio-btn" data-speak="Learn">♫ Listen</button>
+      </article>
+
+      <article class="word-card">
+        <p class="word-category">NOUN</p>
+        <h3>Knowledge</h3>
+        <p class="meaning">Pengetahuan</p>
+        <p class="example">"Knowledge is powerful."</p>
+        <button class="audio-btn" data-speak="Knowledge">♫ Listen</button>
+      </article>
+
+      <article class="word-card">
+        <p class="word-category">ADJECTIVE</p>
+        <h3>Wonderful</h3>
+        <p class="meaning">Luar biasa</p>
+        <p class="example">"Today is a wonderful day."</p>
+        <button class="audio-btn" data-speak="Wonderful">♫ Listen</button>
+      </article>
+
+      <article class="word-card">
+        <p class="word-category">VERB</p>
+        <h3>Improve</h3>
+        <p class="meaning">Meningkatkan</p>
+        <p class="example">"I want to improve my English."</p>
+        <button class="audio-btn" data-speak="Improve">♫ Listen</button>
+      </article>
+
+      <article class="word-card">
+        <p class="word-category">NOUN</p>
+        <h3>Confidence</h3>
+        <p class="meaning">Kepercayaan diri</p>
+        <p class="example">"Speak with confidence."</p>
+        <button class="audio-btn" data-speak="Confidence">♫ Listen</button>
+      </article>
+
+      <article class="word-card">
+        <p class="word-category">ADJECTIVE</p>
+        <h3>Lovely</h3>
+        <p class="meaning">Menyenangkan / Indah</p>
+        <p class="example">"What a lovely afternoon!"</p>
+        <button class="audio-btn" data-speak="Lovely">♫ Listen</button>
+      </article>
+
+      <article class="word-card">
+        <p class="word-category">VERB</p>
+        <h3>Believe</h3>
+        <p class="meaning">Percaya</p>
+        <p class="example">"Believe in yourself."</p>
+        <button class="audio-btn" data-speak="Believe">♫ Listen</button>
+      </article>
+
+    </div>
+  </section>
+
+
+  <!-- GRAMMAR -->
+
+  <section class="section soft-section" id="grammar">
+
+    <div class="section-heading">
+      <p class="eyebrow">BUILD YOUR FOUNDATION</p>
+      <h2>English <span>Grammar</span></h2>
+      <p>Simple grammar lessons for beginners.</p>
+    </div>
+
+    <div class="lesson-grid">
+
+      <article class="lesson-card">
+        <span class="lesson-number">LESSON 01</span>
+        <h3>To Be: Am, Is, Are</h3>
+        <p>Use these words to describe people, things and situations.</p>
+        <div class="lesson-example">
+          I am a student.<br>
+          She is beautiful.<br>
+          They are happy.
+        </div>
+        <button class="audio-btn" data-speak="I am a student. She is beautiful. They are happy.">
+          ♫ Listen
+        </button>
+      </article>
+
+      <article class="lesson-card">
+        <span class="lesson-number">LESSON 02</span>
+        <h3>Simple Present Tense</h3>
+        <p>Use this tense for habits, routines and general facts.</p>
+        <div class="lesson-example">
+          I study English.<br>
+          She reads a book.<br>
+          We love learning.
+        </div>
+        <button class="audio-btn" data-speak="I study English. She reads a book. We love learning.">
+          ♫ Listen
+        </button>
+      </article>
+
+      <article class="lesson-card">
+        <span class="lesson-number">LESSON 03</span>
+        <h3>Articles: A, An, The</h3>
+        <p>Articles are used before nouns.</p>
+        <div class="lesson-example">
+          A book.<br>
+          An apple.<br>
+          The beautiful garden.
+        </div>
+        <button class="audio-btn" data-speak="A book. An apple. The beautiful garden.">
+          ♫ Listen
+        </button>
+      </article>
+
+      <article class="lesson-card">
+        <span class="lesson-number">LESSON 04</span>
+        <h3>Pronouns</h3>
+        <p>Pronouns replace nouns in sentences.</p>
+        <div class="lesson-example">
+          I am happy.<br>
+          She is my friend.<br>
+          They are students.
+        </div>
+        <button class="audio-btn" data-speak="I am happy. She is my friend. They are students.">
+          ♫ Listen
+        </button>
+      </article>
+
+      <article class="lesson-card">
+        <span class="lesson-number">LESSON 05</span>
+        <h3>Simple Past Tense</h3>
+        <p>Use this tense for completed past actions.</p>
+        <div class="lesson-example">
+          I studied yesterday.<br>
+          She visited London.<br>
+          We watched a film.
+        </div>
+        <button class="audio-btn" data-speak="I studied yesterday. She visited London. We watched a film.">
+          ♫ Listen
+        </button>
+      </article>
+
+      <article class="lesson-card">
+        <span class="lesson-number">LESSON 06</span>
+        <h3>Future: Will</h3>
+        <p>Use will to talk about future actions.</p>
+        <div class="lesson-example">
+          I will learn English.<br>
+          She will travel.<br>
+          We will succeed.
+        </div>
+        <button class="audio-btn" data-speak="I will learn English. She will travel. We will succeed.">
+          ♫ Listen
+        </button>
+      </article>
+
+    </div>
+  </section>
+
+
+  <!-- CONVERSATION -->
+
+  <section class="section" id="conversation">
+
+    <div class="section-heading">
+      <p class="eyebrow">SPEAK WITH CONFIDENCE</p>
+      <h2>Daily <span>Conversation</span></h2>
+      <p>Practise everyday English expressions.</p>
+    </div>
+
+    <div class="conversation-list">
+
+      <article class="conversation-card">
+        <h3>01. Introducing Yourself</h3>
+
+        <div class="dialogue">
+          <p><strong>A:</strong> Hello! What's your name?</p>
+          <button data-speak="Hello! What's your name?">♫</button>
+
+          <p><strong>B:</strong> My name is Reva. Nice to meet you!</p>
+          <button data-speak="My name is Reva. Nice to meet you!">♫</button>
+
+          <p><strong>A:</strong> Nice to meet you too!</p>
+          <button data-speak="Nice to meet you too!">♫</button>
+        </div>
+      </article>
+
+      <article class="conversation-card">
+        <h3>02. At a Café</h3>
+
+        <div class="dialogue">
+          <p><strong>A:</strong> Good morning. What would you like?</p>
+          <button data-speak="Good morning. What would you like?">♫</button>
+
+          <p><strong>B:</strong> I'd like a cup of tea, please.</p>
+          <button data-speak="I'd like a cup of tea, please.">♫</button>
+
+          <p><strong>A:</strong> Certainly. Anything else?</p>
+          <button data-speak="Certainly. Anything else?">♫</button>
+        </div>
+      </article>
+
+      <article class="conversation-card">
+        <h3>03. Asking for Directions</h3>
+
+        <div class="dialogue">
+          <p><strong>A:</strong> Excuse me, where is the station?</p>
+          <button data-speak="Excuse me, where is the station?">♫</button>
+
+          <p><strong>B:</strong> It is next to the library.</p>
+          <button data-speak="It is next to the library.">♫</button>
+
+          <p><strong>A:</strong> Thank you very much!</p>
+          <button data-speak="Thank you very much!">♫</button>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+
+  <!-- PRONUNCIATION -->
+
+  <section class="section soft-section" id="pronunciation">
+
+    <div class="section-heading">
+      <p class="eyebrow">LISTEN AND REPEAT</p>
+      <h2>British <span>Pronunciation</span></h2>
+      <p>Listen to English with a British voice when available.</p>
+    </div>
+
+    <div class="pronunciation-box">
+
+      <div class="pronunciation-icon">♫</div>
+
+      <h3>Speak Like a British Learner</h3>
+
+      <p>
+        Enter an English word or sentence and listen to its pronunciation.
+      </p>
+
+      <label for="customText">Your English sentence</label>
+
+      <textarea id="customText"
+        placeholder="Type something in English..."
+        rows="3"></textarea>
+
+      <label for="speed">Speaking Speed</label>
+
+      <select id="speed">
+        <option value="0.7">Slow</option>
+        <option value="0.85">Normal - Slow</option>
+        <option value="1" selected>Normal</option>
+        <option value="1.15">Fast</option>
+      </select>
+
+      <div class="practice-sentence">
+        <p>"The quick brown fox jumps over the lazy dog."</p>
+        <button class="audio-btn"
+          data-speak="The quick brown fox jumps over the lazy dog.">
+          ♫ Listen to Example
+        </button>
+      </div>
+
+      <div class="pronunciation-actions">
+        <button class="primary-btn" id="speakCustom">
+          ♫ Play Pronunciation
+        </button>
+
+        <button class="stop-btn" id="stopAudio">
+          ■ Stop Audio
+        </button>
+      </div>
+
+      <p class="small-note">
+        British voice availability depends on your browser and device.
+      </p>
+
+    </div>
+  </section>
+
+
+  <!-- QUIZ -->
+
+  <section class="section" id="quiz">
+
+    <div class="section-heading">
+      <p class="eyebrow">TEST YOUR KNOWLEDGE</p>
+      <h2>Pinklish <span>Mini Quiz</span></h2>
+      <p>Let's see how much you have learned!</p>
+    </div>
+
+    <div class="quiz-box">
+
+      <div id="quiz-content"></div>
+
+      <p id="quiz-result" aria-live="polite"></p>
+
+      <button class="primary-btn" id="next-question">
+        Next Question →
+      </button>
+
+      <button class="secondary-btn hidden"
+        id="restart-quiz">
+        Try Again ♡
+      </button>
+
+    </div>
+
+  </section>
+
+
+  <!-- PROGRESS -->
+
+  <section class="section soft-section" id="progress">
+
+    <div class="section-heading">
+      <p class="eyebrow">YOUR LEARNING JOURNEY</p>
+      <h2>My <span>Progress</span></h2>
+      <p>Keep practising and celebrate your improvement.</p>
+    </div>
+
+    <div class="progress-card">
+
+      <div class="progress-stat">
+        <h3 id="quiz-score">0%</h3>
+        <p>Latest Quiz Score</p>
+      </div>
+
+      <div class="progress-stat">
+        <h3 id="quiz-completed">0</h3>
+        <p>Completed Quizzes</p>
+      </div>
+
+      <div class="progress-stat">
+        <h3>Beginner</h3>
+        <p>Current Level</p>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ABOUT ME -->
+
+  <section class="section" id="about">
+
+    <div class="section-heading">
+      <p class="eyebrow">THE CREATOR BEHIND PINKLISH</p>
+      <h2>About <span>Me</span></h2>
+      <p>A little introduction from the creator.</p>
+    </div>
+
+    <div class="profile-card">
+
+      <div class="profile-avatar">
+        🎀
+      </div>
+
+      <div class="profile-info">
+
+        <p class="eyebrow">HELLO, NICE TO MEET YOU!</p>
+
+        <h2>Reva Rizki Julianti</h2>
+
+        <p>
+          Hello! My name is Reva Rizki Julianti.
+          I am someone who loves learning new things,
+          exploring technology, and expressing creativity.
+        </p>
+
+        <p>
+          I created Pinklish as a lovely space for beginners
+          to learn English, especially British pronunciation,
+          in a simple, enjoyable, and elegant way.
+        </p>
+
+        <p>
+          I believe that learning something new is a beautiful
+          journey. Every little step brings us closer to our dreams.
+        </p>
+
+        <div class="profile-tags">
+          <span>♡ Coding</span>
+          <span>♡ Technology</span>
+          <span>♡ Creativity</span>
+          <span>♡ Learning Languages</span>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- FOOTER -->
+
+  <footer>
+
+    <h2>Pinklish<span>.</span></h2>
+
+    <p>Learn English with elegance and confidence.</p>
+    <p>Keep learning, keep growing, and believe in yourself.</p>
+
+    <p class="footer-credit">
+      Created with love by Reva Rizki Julianti ♡
+    </p>
+
+    <p class="copyright">
+      © 2026 Pinklish. All Rights Reserved.
+    </p>
+
+  </footer>
+
+</div>
+
+<script src="script.js"></script>
+
+<!-- PINKLISH SURPRISE GIFT -->
+
+<div class="gift-overlay" id="giftOverlay">
+
+    <div class="gift-card">
+
+        <div class="gift-ribbon">🎀</div>
+
+        <p class="gift-eyebrow">
+            A LITTLE SURPRISE FOR YOU
+        </p>
+
+        <h2 class="gift-title">
+            I Have a Little Gift for You!
+        </h2>
+
+        <p class="gift-subtitle">
+            Because every little achievement deserves to be celebrated.
+        </p>
+
+        <div class="gift-quote">
+
+            <p>
+                "Believe in yourself. Every small step
+                brings you closer to your dreams."
+            </p>
+
+            <small>
+                A LITTLE REMINDER FROM PINKLISH
+            </small>
+
+        </div>
+
+        <button
+            class="gift-open-btn"
+            id="openGiftButton"
+            type="button">
+
+            OPEN MY GIFT ♡
+
+        </button>
+
+        <p class="gift-credit">
+            Made with love, sparkle and a little pink magic.
+        </p>
+
+    </div>
+
+</div>
+</body>
+</html>
